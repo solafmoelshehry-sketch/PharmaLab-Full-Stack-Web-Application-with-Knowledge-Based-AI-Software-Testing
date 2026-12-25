@@ -1,47 +1,150 @@
 # PharmaLab – Interactive 3D Pharmaceutical Virtual Laboratory & Learning Platform
 
-## Overview
-PharmaLab is a full-stack web-based 3D interactive pharmaceutical virtual laboratory and educational simulation platform designed for pharmacy students.
+## **PROJECT OVERVIEW**
 
-## Architecture
-- **Frontend:** HTML5, CSS3 (Modern Clinical UI), Vanilla ES6 Modules, Three.js (r128) with OrbitControls & First-Person WASD + Mouse Look Navigation, Raycasting, and HTML5 Canvas Charts.
-- **Backend:** Node.js + Express.js REST API (`server/server.js`) with persistent JSON database (`data/pharmalab_db.json`) structured for seamless SQLite/PostgreSQL migration, plus automatic browser `localStorage` fallback if opened statically.
+PharmaLab is a **FULL-STACK WEB-BASED 3D INTERACTIVE PHARMACEUTICAL VIRTUAL LABORATORY** and educational simulation platform designed for pharmacy students.
 
-## Included Modules
-1. **Authentication & Student Profile:** Multi-student accounts, persistent session, student ID, progress metrics.
-2. **Dynamic Dashboard:** Real-time computed stats (completed/remaining experiments, average score, lab time, last experiment, overall progress, recent results, recommended next experiment).
-3. **3D Virtual Laboratory (Three.js):**
-   - Full realistic clinical lab room with tiled floor, laboratory benches, shelving, windows, overhead lighting, and wall signage.
-   - **4 Interactive Workstations:** Weighing Station, Solution Preparation Station, Formulation Station, Quality Control Station.
-   - **20+ Distinct 3D Equipment Models:** Analytical Balance, Digital Balance, Weighing Boats, Spatulas, Beakers, Graduated Cylinders, Volumetric Flasks, Stirring Rods, Magnetic Stirrer, Hot Plate, Mortar & Pestle, Funnels, Pipettes, Test Tubes, Petri Dishes, Cream Mixer, Tablet Disintegration Apparatus, Dissolution Testing Apparatus, Reagent Bottles, Storage Containers.
-   - **Dual Navigation Modes:** Orbit / Exploration Mode & First-Person Walk Mode (`WASD` movement, mouse look, `E` key workstation interaction, room & bench collision bounds).
-4. **Unified Experiment Engine & 6 Full Interactive Practical Simulations:**
-   - **Exp 1:** Powder Weighing (Target 2.50 g ±0.05 g, Tare, gradual +/- dosing, overweight/underweight/invalid procedure detection).
-   - **Exp 2:** Solution Preparation (Concentration/volume calculation, weighing, dissolving, volumetric flask transfer, meniscus dilution).
-   - **Exp 3:** Cream Emulsion Preparation (Aqueous & oil phase prep, dual heating to 70°C, phase addition, emulsification visual state & viscosity).
-   - **Exp 4:** Suspension Preparation (Trituration in mortar & pestle, levigation/wetting, suspending agent addition, geometric dilution, sedimentation stability).
-   - **Exp 5:** Tablet Disintegration Test (USP medium 37°C ±0.5°C, live timer, visual tablet breakup stages, pharmacopoeial pass/fail evaluation).
-   - **Exp 6:** Dissolution Testing (USP Apparatus II paddle, timed sampling intervals, % drug release curve plotted live, Q-value acceptance check).
-5. **Learning Center:** 9 structured pharmaceutical modules with theory, formulas, equipment guides, and interactive self-assessment quizzes.
-6. **My Reports & Analytics:** Complete attempt history, performance charts, weak-area diagnostics, and one-click CSV & Printable PDF report export.
+The project combines **WEB DEVELOPMENT, KNOWLEDGE-BASED ARTIFICIAL INTELLIGENCE, AND SOFTWARE VERIFICATION & TESTING** to provide an interactive learning environment that simulates practical pharmaceutical experiments.
 
-## How to Run
+## **SYSTEM ARCHITECTURE**
+
+- **FRONTEND:** HTML5, CSS3, Vanilla JavaScript (ES6 Modules), Three.js (r128), OrbitControls, First-Person Navigation, Raycasting, and HTML5 Canvas Charts.
+- **BACKEND:** Node.js and Express.js REST API.
+- **DATABASE:** Persistent JSON Database with browser localStorage fallback.
+
+## **INCLUDED MODULES**
+
+### **1. AUTHENTICATION & STUDENT PROFILE**
+- Multi-student accounts.
+- Student ID and profile management.
+- Persistent sessions.
+- Individual learning progress.
+
+### **2. DYNAMIC DASHBOARD**
+- Completed and remaining experiments.
+- Average scores and lab time.
+- Overall progress tracking.
+- Recent results and recommended experiments.
+
+### **3. 3D VIRTUAL PHARMACEUTICAL LABORATORY**
+An interactive 3D laboratory environment built using **THREE.JS**, featuring:
+
+- Realistic laboratory room and equipment.
+- **4 INTERACTIVE WORKSTATIONS:**
+  - Weighing Station.
+  - Solution Preparation Station.
+  - Formulation Station.
+  - Quality Control Station.
+- **20+ DISTINCT 3D EQUIPMENT MODELS.**
+- Orbit and First-Person Navigation Modes.
+- Interactive equipment and workstation exploration.
+
+### **4. INTERACTIVE PRACTICAL EXPERIMENTS**
+
+The platform includes **6 FULL INTERACTIVE PHARMACEUTICAL SIMULATIONS:**
+
+1. **POWDER WEIGHING:** Accurate weighing, tare operations, and dose validation.
+2. **SOLUTION PREPARATION:** Concentration calculations, dissolving, and dilution.
+3. **CREAM EMULSION PREPARATION:** Oil and aqueous phases, heating, and emulsification.
+4. **SUSPENSION PREPARATION:** Trituration, levigation, and geometric dilution.
+5. **TABLET DISINTEGRATION TEST:** Temperature control, live timing, and pass/fail evaluation.
+6. **DISSOLUTION TESTING:** Drug release monitoring, live charts, and acceptance evaluation.
+
+### **5. LEARNING CENTER**
+- **9 STRUCTURED PHARMACEUTICAL LEARNING MODULES.**
+- Pharmaceutical theories and formulas.
+- Equipment guides.
+- Interactive self-assessment quizzes.
+
+### **6. KNOWLEDGE-BASED ARTIFICIAL INTELLIGENCE (AI)**
+
+The project incorporates a **KNOWLEDGE-BASED AI COMPONENT** using **PROTÉGÉ** to represent pharmaceutical knowledge and support logical reasoning.
+
+- **KNOWLEDGE REPRESENTATION:** Organizing pharmaceutical concepts and their relationships using Ontology.
+- **ONTOLOGY DEVELOPMENT:** Defining classes, properties, and relationships within the pharmaceutical knowledge domain.
+- **LOGICAL REASONING:** Applying logical rules to analyze represented pharmaceutical knowledge.
+- **INFERENCE:** Deriving new knowledge from existing facts and relationships.
+- **LOGICAL QUERIES:** Supporting knowledge-based queries through ontology reasoning.
+
+### **7. MY REPORTS & ANALYTICS**
+- Complete experiment attempt history.
+- Performance charts and statistics.
+- Weak-area diagnostics.
+- CSV and Printable PDF report export.
+
+## **TECHNOLOGIES & TOOLS**
+
+- **HTML5**
+- **CSS3**
+- **JAVASCRIPT (ES6)**
+- **THREE.JS**
+- **NODE.JS**
+- **EXPRESS.JS**
+- **JSON DATABASE**
+- **PROTÉGÉ**
+- **NODE.JS TEST RUNNER**
+
+## **SOFTWARE VERIFICATION & TESTING**
+
+The project includes an automated testing suite under the `test/` directory.
+
+- **UNIT TESTING:** Testing individual validation functions and application logic.
+- **API INTEGRATION TESTING:** Verifying communication between application components through REST API endpoints.
+- **SYSTEM TESTING:** Evaluating overall application behavior.
+- **DEFECT TRACKING:** Identifying and fixing defects.
+- **REGRESSION TESTING:** Ensuring existing functionality remains correct after fixes.
+
+The test suite uses **NODE.JS BUILT-IN `node:test`** and includes isolated API testing with a temporary JSON database.
+
+## **HOW TO RUN**
+
+Install dependencies:
+
 ```bash
 npm install
+```
+
+Start the application:
+
+```bash
 npm start
 ```
-Then open `http://localhost:3000` in your browser.
-*(Note: You can also open `public/index.html` directly via VS Code Live Server; the data layer automatically falls back to browser `localStorage` when the Node server is offline.)*
 
-## Software Verification & Testing
-The project includes automated verification tests under `test/`.
+Open the application in your browser:
+
+```text
+http://localhost:3000
+```
+
+### **RUN TESTS**
+
+Run all tests:
 
 ```bash
-npm install
 npm test
 ```
 
-Run only unit tests with `npm run test:unit`, or API integration/system tests with `npm run test:api`.
-The test suite uses Node.js built-in `node:test`. API tests start an isolated server and temporary JSON database so they do not overwrite the application's normal data file.
+Run unit tests only:
 
-See `PharmaLab_Software_Testing_Report.docx` (provided separately) for the report draft, test cases, execution status, and defect record. Update all `Not Run` statuses and attach screenshots after executing the API tests on the team's computer.
+```bash
+npm run test:unit
+```
+
+Run API tests:
+
+```bash
+npm run test:api
+```
+
+## **PROJECT STRUCTURE**
+
+- **public/** – Frontend files and interactive interface.
+- **server/** – Backend server and validation logic.
+- **data/** – Application database.
+- **test/** – Unit and API testing files.
+
+## **CONCLUSION**
+
+**PharmaLab** combines **FULL-STACK WEB DEVELOPMENT, 3D SIMULATION, KNOWLEDGE-BASED ARTIFICIAL INTELLIGENCE, AND SOFTWARE VERIFICATION** in one educational platform.
+
+It provides pharmacy students with an interactive environment to explore pharmaceutical concepts, perform practical simulations, access structured learning materials, and benefit from ontology-based knowledge reasoning.
